@@ -1,6 +1,6 @@
-package com.github.jvtorres93.lp2labfinal.repository;
+package com.github.JVTorres93.LP2_labfinal.repository;
 
-import com.github.jvtorres93.lp2labfinal.model.Personagem;
+import com.github.JVTorres93.LP2_labfinal.model.Personagem;
 import java.util.List;
 import java.util.Optional;
 

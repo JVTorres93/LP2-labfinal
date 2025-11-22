@@ -1,4 +1,4 @@
-package com.github.jvtorres93.lp2labfinal.model;
+package com.github.JVTorres93.LP2_labfinal.model;
 
 import lombok.AllArgsConstructor;
 import lombok.Data;
