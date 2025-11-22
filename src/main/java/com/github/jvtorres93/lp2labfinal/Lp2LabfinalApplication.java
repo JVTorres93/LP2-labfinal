@@ -1,4 +1,4 @@
-package com.github.JVTorres93.LP2_labfinal;
+package com.github.jvtorres93.lp2labfinal;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
